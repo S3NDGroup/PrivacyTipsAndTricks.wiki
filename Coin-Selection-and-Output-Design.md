@@ -12,7 +12,7 @@ Coin Selection and Output Recommendations
 
 ## Dust
 
-Never spend a dust output that would increase the fee more than the value of the input.
+Never spend a dust output that would increase the fee more than the value of the input. Unless with explicit user permission.
 
 
 ## Change
