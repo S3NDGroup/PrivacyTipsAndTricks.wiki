@@ -1,6 +1,6 @@
-# Coin Selection and Output Recommendations
+Coin Selection and Output Recommendations
 
-Inputs:
+## Inputs:
 * Pick single large output that is slightly larger than send value:
   * If possible create 1 - 1 transaction with remainder being a reasonable fee.
   * If change output needed, try to create a round-value output that is at-least 10x the fee.
@@ -10,12 +10,12 @@ Inputs:
   * Try to create two outputs of identical amount: (i) spend (ii) change.
   * If fee too large create 3 outputs: (i) spend (ii) change (iii) small change round value (at least 10x fee).
 
-# Dust
+## Dust
 
 Never spend a dust output that would increase the fee more than the value of the input.
 
 
-# Change
+## Change
 
 In General:
 Never create a small change output if it would increase the required fee by more than the output's value.
