@@ -7,8 +7,8 @@ Inputs:
   * If change would be less than 10x fee, try to find a larger input to spend.
 
 * If large input is more than 2x amount to be spent:
-  * Try to create two outputs of identical amount: (i) spend (ii) change, and fee.
-  * If fee too large create 3 outputs: (i) spend (ii) change (iii) small change round value, and fee.
+  * Try to create two outputs of identical amount: (i) spend (ii) change.
+  * If fee too large create 3 outputs: (i) spend (ii) change (iii) small change round value (at least 10x fee).
 
 
 
